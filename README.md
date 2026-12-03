@@ -100,6 +100,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0859-buddy-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0929-unique-email-addresses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0942-di-string-match) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Stack
 |  |
@@ -150,4 +151,9 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0859-buddy-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0929-unique-email-addresses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+## Counting
+|  |
+| ------- |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 <!---LeetCode Topics End-->
