@@ -96,6 +96,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0020-valid-parentheses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
+| [0205-isomorphic-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0678-valid-parenthesis-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0859-buddy-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0929-unique-email-addresses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
@@ -150,6 +151,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0859-buddy-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0929-unique-email-addresses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
