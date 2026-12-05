@@ -42,6 +42,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0678-valid-parenthesis-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
+| [1137-n-th-tribonacci-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Depth-First Search
 |  |
@@ -83,6 +84,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | ------- |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
+| [1137-n-th-tribonacci-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -90,6 +92,7 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 ## String
 |  |
 | ------- |
