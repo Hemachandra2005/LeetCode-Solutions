@@ -14,7 +14,7 @@ class Solution {
         }
         for(int i=2;i<=n;i++){
 
-            for(int j=i;j>=0;j--){
+            for(int j=i-1;j>=0;j--){
 
                 if(dp[j]==1){
                     dp[i]=Math.min(dp[j]+dp[i-j],dp[i]);
