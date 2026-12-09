@@ -12,6 +12,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0120-triangle](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -90,6 +91,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | ------- |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
+| [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [1137-n-th-tribonacci-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -183,4 +185,24 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0279-perfect-squares) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
