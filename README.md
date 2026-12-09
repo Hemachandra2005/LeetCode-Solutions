@@ -36,6 +36,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0119-pascals-triangle-ii) |
@@ -89,6 +90,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
@@ -205,4 +207,8 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
