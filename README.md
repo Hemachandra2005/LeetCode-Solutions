@@ -96,6 +96,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0279-perfect-squares) |
+| [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [1137-n-th-tribonacci-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
@@ -158,6 +159,7 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
