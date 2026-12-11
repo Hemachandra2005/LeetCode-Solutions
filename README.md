@@ -90,6 +90,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
@@ -211,4 +212,8 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0062-unique-paths) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
