@@ -92,6 +92,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | ------- |
 | [0050-powx-n](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
@@ -158,6 +159,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -218,4 +220,8 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0050-powx-n) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
