@@ -15,6 +15,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0221-maximal-square) |
+| [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0463-island-perimeter](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0463-island-perimeter) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
@@ -96,6 +97,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0204-count-primes](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [1137-n-th-tribonacci-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
@@ -160,18 +162,21 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
+| [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0859-buddy-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0859-buddy-strings) |
 | [0929-unique-email-addresses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
@@ -183,6 +188,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0338-counting-bits) |
 ## Knapsack Problem
 |  |
