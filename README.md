@@ -168,6 +168,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | ------- |
 | [0069-sqrtx](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0704-binary-search) |
@@ -241,4 +242,8 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
