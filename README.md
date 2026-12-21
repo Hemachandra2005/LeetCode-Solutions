@@ -6,6 +6,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0079-word-search](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0118-pascals-triangle](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
@@ -170,6 +171,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
