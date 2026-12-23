@@ -22,6 +22,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0221-maximal-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0463-island-perimeter](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0463-island-perimeter) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
@@ -60,6 +61,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0221-maximal-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0279-perfect-squares](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0338-counting-bits) |
+| [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
@@ -148,6 +150,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0942-di-string-match](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0942-di-string-match) |
 ## Bracket Sequences
@@ -158,6 +161,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [2256-minimum-average-difference](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -188,6 +192,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0278-first-bad-version](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
+| [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
