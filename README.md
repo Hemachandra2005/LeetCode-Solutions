@@ -24,6 +24,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0221-maximal-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0463-island-perimeter](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0463-island-perimeter) |
@@ -176,6 +177,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Two Pointers
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0942-di-string-match](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0942-di-string-match) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -201,6 +203,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0240-search-a-2d-matrix-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
@@ -238,6 +241,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | ------- |
 | [0231-power-of-two](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0342-power-of-four) |
 ## Knapsack Problem
@@ -299,4 +303,12 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
