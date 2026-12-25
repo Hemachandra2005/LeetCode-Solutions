@@ -29,6 +29,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0463-island-perimeter](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0463-island-perimeter) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0733-flood-fill) |
@@ -67,6 +68,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0279-perfect-squares](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0542-01-matrix](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
@@ -88,6 +90,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0200-number-of-islands](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0463-island-perimeter](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0733-flood-fill) |
@@ -109,6 +112,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0221-maximal-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0463-island-perimeter](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
