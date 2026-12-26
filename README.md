@@ -85,6 +85,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0547-number-of-provinces](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
@@ -97,6 +98,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0547-number-of-provinces](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1020-number-of-enclaves) |
 ## Union-Find
@@ -106,6 +108,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0200-number-of-islands](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
+| [0785-is-graph-bipartite](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
@@ -315,6 +318,7 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -323,4 +327,12 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
