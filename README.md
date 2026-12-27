@@ -146,6 +146,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Memoization
 |  |
 | ------- |
@@ -166,6 +167,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -204,6 +206,7 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
