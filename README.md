@@ -143,6 +143,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0342-power-of-four](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [1137-n-th-tribonacci-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
+| [3280-convert-date-to-binary](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3280-convert-date-to-binary) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -165,6 +166,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0942-di-string-match](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0942-di-string-match) |
 | [1844-replace-all-digits-with-characters](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [3280-convert-date-to-binary](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
