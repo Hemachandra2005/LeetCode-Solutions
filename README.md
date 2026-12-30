@@ -6,6 +6,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
@@ -252,6 +253,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
