@@ -39,6 +39,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0746-min-cost-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
+| [0904-fruit-into-baskets](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0929-unique-email-addresses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [0931-minimum-falling-path-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0942-di-string-match](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0942-di-string-match) |
@@ -265,6 +266,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0268-missing-number](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0859-buddy-strings](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0859-buddy-strings) |
+| [0904-fruit-into-baskets](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0929-unique-email-addresses](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Counting
@@ -360,6 +362,7 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0904-fruit-into-baskets](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
