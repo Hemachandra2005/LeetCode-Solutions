@@ -47,6 +47,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [1020-number-of-enclaves](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1020-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1552-magnetic-force-between-two-balls) |
 | [2057-smallest-index-with-equal-value](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/2057-smallest-index-with-equal-value) |
@@ -195,6 +196,7 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2256-minimum-average-difference](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -349,4 +351,8 @@ My solutions to LeetCode algorithmic problems in Java.
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0785-is-graph-bipartite) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
