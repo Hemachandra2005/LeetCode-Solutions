@@ -9,6 +9,7 @@ My solutions to LeetCode algorithmic problems in Java.
 | [0001-two-sum](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -65,6 +66,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
@@ -336,6 +338,7 @@ My solutions to LeetCode algorithmic problems in Java.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Hemachandra2005/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Graph Theory
 |  |
