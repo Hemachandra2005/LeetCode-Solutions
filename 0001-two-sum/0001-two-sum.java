@@ -3,7 +3,7 @@ class Solution {
         int n=nums.length;
         int ans[]=new int[2];
         for(int i=0;i<n;i++){
-            for(int j=0;j<n;j++){
+            for(int j=i;j<n;j++){
                 if(i!=j){
                   if(nums[i]+nums[j]==target){
                    ans[0]=i;
